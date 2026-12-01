@@ -1,6 +1,6 @@
 # OBS Studio — Windows Portable
 
-![version](https://img.shields.io/badge/version-v33.0.3-blue?style=flat-square) ![platform](https://img.shields.io/badge/platform-Windows_10_%7C_11-0078D6?style=flat-square) ![license](https://img.shields.io/badge/license-GPL-2.0-green?style=flat-square) ![status](https://img.shields.io/badge/status-unofficial-orange?style=flat-square)
+![version](https://img.shields.io/badge/version-v33.0.3-blue?style=flat-square) ![platform](https://img.shields.io/badge/platform-Windows_10_%7C_11-0078D6?style=flat-square) ![status](https://img.shields.io/badge/status-unofficial-orange?style=flat-square)
 
 > **Unofficial package.** Not affiliated with the OBS Studio maintainers. Upstream project: [obsproject/obs-studio](https://github.com/obsproject/obs-studio).
 
